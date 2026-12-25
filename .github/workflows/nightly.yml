@@ -34,7 +34,7 @@ concurrency:
 env:
   # keep in step with ci.yml (and mise.toml for the tool versions themselves)
   # renovate: datasource=github-releases depName=jdx/mise
-  MISE_VERSION: "2026.9.18"
+  MISE_VERSION: "2026.12.17"
 
 jobs:
   fuzz:
@@ -47,7 +47,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Install mise (and the pinned tools from mise.toml)
-        uses: jdx/mise-action@94c60b39bc2d90ab2f9bab27f38d3cc4812c1834 # v5.1.0
+        uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
         with:
           version: ${{ env.MISE_VERSION }}
 
@@ -87,7 +87,7 @@ jobs:
           fetch-depth: 0
 
       - name: Install mise (and the pinned tools from mise.toml)
-        uses: jdx/mise-action@94c60b39bc2d90ab2f9bab27f38d3cc4812c1834 # v5.1.0
+        uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
         with:
           version: ${{ env.MISE_VERSION }}
 

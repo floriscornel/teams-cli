@@ -24,30 +24,30 @@ teams post <channel|chat> [text|-] [flags]
 ### Options
 
 ```
-      --dry-run               print the Graph request without sending it
-      --file stringArray      file to attach (repeatable); an image up to 4 MB is embedded inline
-  -h, --help                  help for post
-      --html                  send the text as HTML, sanitized against the Teams allow-list
-      --importance string     message importance: high or urgent (default normal)
-      --md                    treat the text as markdown (the default) (default true)
-      --mention stringArray   person to mention (repeatable); the text must name them, e.g. @alice
-      --subject string        subject line (channels and chats both store one)
-      --team string           team the channel belongs to, when the reference does not say
-      --text                  send the text verbatim, without markdown or HTML
+      --dry-run[=true|false]   print the Graph request without sending it
+      --file stringArray       file to attach (repeatable); an image up to 4 MB is embedded inline
+  -h, --help[=true|false]      help for post
+      --html[=true|false]      send the text as HTML, sanitized against the Teams allow-list
+      --importance string      message importance: high or urgent (default normal)
+      --md[=true|false]        treat the text as markdown (the default) (default true)
+      --mention stringArray    person to mention (repeatable); the text must name them, e.g. @alice
+      --subject string         subject line (channels and chats both store one)
+      --team string            team the channel belongs to, when the reference does not say
+      --text[=true|false]      send the text verbatim, without markdown or HTML
 ```
 
 ### Options inherited from parent commands
 
 ```
-      --jq string        filter JSON output through a jq expression (implies --json)
-      --json             machine-readable JSON output
-      --no-color         disable colours (also honours NO_COLOR)
-      --no-input         never prompt; fail fast instead
-      --profile string   profile to use (default: the configured default_profile)
-      --quiet            suppress progress messages on stderr
-      --read-only        refuse write commands
-      --refresh          ignore cached names and resolve them again
-  -v, --verbose count    verbose diagnostics on stderr (-v, -vv)
+      --jq string                filter JSON output through a jq expression (implies --json)
+      --json[=true|false]        machine-readable JSON output
+      --no-color[=true|false]    disable colours (also honours NO_COLOR)
+      --no-input[=true|false]    never prompt; fail fast instead
+      --profile string           profile to use (default: the configured default_profile)
+      --quiet[=true|false]       suppress progress messages on stderr
+      --read-only[=true|false]   refuse write commands
+      --refresh[=true|false]     ignore cached names and resolve them again
+  -v, --verbose count            verbose diagnostics on stderr (-v, -vv)
 ```
 
 ### SEE ALSO

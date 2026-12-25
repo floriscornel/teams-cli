@@ -18,26 +18,26 @@ teams unread [flags]
 ### Options
 
 ```
-      --all            every unread chat, however old (no window)
-      --chats          only unread chats
-  -h, --help           help for unread
-      --mentions       only unread mentions
-      --since string   window to look back over (default 24h; a duration or a timestamp)
-      --until string   ignore activity newer than this
+      --all[=true|false]        every unread chat, however old (no window)
+      --chats[=true|false]      only unread chats
+  -h, --help[=true|false]       help for unread
+      --mentions[=true|false]   only unread mentions
+      --since string            window to look back over (default 24h; a duration or a timestamp)
+      --until string            ignore activity newer than this
 ```
 
 ### Options inherited from parent commands
 
 ```
-      --jq string        filter JSON output through a jq expression (implies --json)
-      --json             machine-readable JSON output
-      --no-color         disable colours (also honours NO_COLOR)
-      --no-input         never prompt; fail fast instead
-      --profile string   profile to use (default: the configured default_profile)
-      --quiet            suppress progress messages on stderr
-      --read-only        refuse write commands
-      --refresh          ignore cached names and resolve them again
-  -v, --verbose count    verbose diagnostics on stderr (-v, -vv)
+      --jq string                filter JSON output through a jq expression (implies --json)
+      --json[=true|false]        machine-readable JSON output
+      --no-color[=true|false]    disable colours (also honours NO_COLOR)
+      --no-input[=true|false]    never prompt; fail fast instead
+      --profile string           profile to use (default: the configured default_profile)
+      --quiet[=true|false]       suppress progress messages on stderr
+      --read-only[=true|false]   refuse write commands
+      --refresh[=true|false]     ignore cached names and resolve them again
+  -v, --verbose count            verbose diagnostics on stderr (-v, -vv)
 ```
 
 ### SEE ALSO

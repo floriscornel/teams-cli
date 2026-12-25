@@ -358,7 +358,7 @@ Resolved by this layout, and worth not re-raising:
   invoking GoReleaser by hand;
 - **`mise run contract` exists**, so the nightly drift job runs the Layer 6
   package rather than the whole suite;
-- **`mise run vuln` is pinned** (govulncheck 1.8.0 in `mise.toml`) instead of
+- **`mise run vuln` is pinned** (govulncheck 1.11.0 in `mise.toml`) instead of
   `go run …@latest`.
 
 Still open:
