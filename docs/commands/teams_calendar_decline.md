@@ -16,26 +16,26 @@ teams calendar decline <event> [flags]
 ### Options
 
 ```
-      --comment string   message to send with the response
-      --dry-run          print the Graph request without sending it
-  -h, --help             help for decline
-      --no-notify        do not tell the organizer about the response
-      --notify           tell the organizer about the response (default true)
-      --propose string   propose a new time as <start>/<end>
+      --comment string           message to send with the response
+      --dry-run[=true|false]     print the Graph request without sending it
+  -h, --help[=true|false]        help for decline
+      --no-notify[=true|false]   do not tell the organizer about the response
+      --notify[=true|false]      tell the organizer about the response (default true)
+      --propose string           propose a new time as <start>/<end>
 ```
 
 ### Options inherited from parent commands
 
 ```
-      --jq string        filter JSON output through a jq expression (implies --json)
-      --json             machine-readable JSON output
-      --no-color         disable colours (also honours NO_COLOR)
-      --no-input         never prompt; fail fast instead
-      --profile string   profile to use (default: the configured default_profile)
-      --quiet            suppress progress messages on stderr
-      --read-only        refuse write commands
-      --refresh          ignore cached names and resolve them again
-  -v, --verbose count    verbose diagnostics on stderr (-v, -vv)
+      --jq string                filter JSON output through a jq expression (implies --json)
+      --json[=true|false]        machine-readable JSON output
+      --no-color[=true|false]    disable colours (also honours NO_COLOR)
+      --no-input[=true|false]    never prompt; fail fast instead
+      --profile string           profile to use (default: the configured default_profile)
+      --quiet[=true|false]       suppress progress messages on stderr
+      --read-only[=true|false]   refuse write commands
+      --refresh[=true|false]     ignore cached names and resolve them again
+  -v, --verbose count            verbose diagnostics on stderr (-v, -vv)
 ```
 
 ### SEE ALSO

@@ -16,26 +16,26 @@ teams thread read <message> [flags]
 ### Options
 
 ```
-      --all            fetch every page of replies
-  -h, --help           help for read
-      --limit int      maximum number of replies (0 means every page)
-      --since string   only replies newer than this (a duration like 24h, or a timestamp)
-      --team string    team the channel belongs to (when the reference does not say)
-      --until string   only replies older than this (a duration like 24h, or a timestamp)
+      --all[=true|false]    fetch every page of replies
+  -h, --help[=true|false]   help for read
+      --limit int           maximum number of replies (0 means every page)
+      --since string        only replies newer than this (a duration like 24h, or a timestamp)
+      --team string         team the channel belongs to (when the reference does not say)
+      --until string        only replies older than this (a duration like 24h, or a timestamp)
 ```
 
 ### Options inherited from parent commands
 
 ```
-      --jq string        filter JSON output through a jq expression (implies --json)
-      --json             machine-readable JSON output
-      --no-color         disable colours (also honours NO_COLOR)
-      --no-input         never prompt; fail fast instead
-      --profile string   profile to use (default: the configured default_profile)
-      --quiet            suppress progress messages on stderr
-      --read-only        refuse write commands
-      --refresh          ignore cached names and resolve them again
-  -v, --verbose count    verbose diagnostics on stderr (-v, -vv)
+      --jq string                filter JSON output through a jq expression (implies --json)
+      --json[=true|false]        machine-readable JSON output
+      --no-color[=true|false]    disable colours (also honours NO_COLOR)
+      --no-input[=true|false]    never prompt; fail fast instead
+      --profile string           profile to use (default: the configured default_profile)
+      --quiet[=true|false]       suppress progress messages on stderr
+      --read-only[=true|false]   refuse write commands
+      --refresh[=true|false]     ignore cached names and resolve them again
+  -v, --verbose count            verbose diagnostics on stderr (-v, -vv)
 ```
 
 ### SEE ALSO

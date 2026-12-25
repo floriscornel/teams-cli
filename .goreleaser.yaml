@@ -23,7 +23,7 @@
 #   .github/workflows/ci.yml  build job -> mise run snapshot
 #   .github/workflows/release.yml      -> mise run release
 #
-# Version: GoReleaser v2.18.x (config version 2).
+# Version: GoReleaser v2.20.x (config version 2).
 
 version: 2
 
